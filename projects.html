@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - TechVerse</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Sidebar Toggle Button -->
+    <button class="sidebar-toggle">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TV</div>
+                <span class="logo-text">TechVerse</span>
+            </a>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <div class="nav-section">
+                <div class="nav-section-title">Menu</div>
+                <a href="index.html" class="nav-link">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="projects.html" class="nav-link active">
+                    <i class="fas fa-code"></i>
+                    <span>Projects</span>
+                </a>
+                <a href="tools.html" class="nav-link">
+                    <i class="fas fa-tools"></i>
+                    <span>Tools</span>
+                </a>
+                <a href="dashboard.html" class="nav-link">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+            
+            <div class="nav-section">
+                <div class="nav-section-title">Contact</div>
+                <a href="contact.html" class="nav-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contact</span>
+                </a>
+            </div>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <a href="contact.html" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                <i class="fas fa-rocket"></i>
+                Get Started
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Header (Mobile) -->
+        <header class="top-header">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TV</div>
+                <span class="logo-text">TechVerse</span>
+            </a>
+        </header>
+
+        <!-- Page Header -->
+        <header class="page-header">
+            <h1 class="page-title">Projects</h1>
+            <p class="page-subtitle">Explore my portfolio of projects and applications</p>
+        </header>
+
+        <!-- Page Content -->
+        <section class="page-content">
+            <!-- Filter Tabs -->
+            <div class="projects-header">
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all">All</button>
+                    <button class="filter-tab" data-filter="web">Web Apps</button>
+                    <button class="filter-tab" data-filter="mobile">Mobile</button>
+                    <button class="filter-tab" data-filter="desktop">Desktop</button>
+                </div>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="grid-3">
+                <!-- Project 1 -->
+                <div class="project-card card" data-category="web">
+                    <div class="project-image">
+                        <span id="project-1-icon">🛒</span>
+                    </div>
+                    <div class="project-overlay">
+                        <button class="btn btn-primary view-project-btn" data-project="project-1">
+                            <i class="fas fa-eye"></i>
+                            View Details
+                        </button>
+                    </div>
+                    <h3 class="project-title">E-Commerce Platform</h3>
+                    <p class="project-description">
+                        Full-featured online store with shopping cart, checkout, and inventory management.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">React</span>
+                        <span class="project-tag">Node.js</span>
+                        <span class="project-tag">MongoDB</span>
+                    </div>
+                    <div class="project-footer">
+                        <div class="project-stats">
+                            <span class="project-stat">
+                                <i class="fas fa-star"></i> 124
+                            </span>
+                            <span class="project-stat">
+                                <i class="fas fa-code-branch"></i> 32
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card card" data-category="web">
+                    <div class="project-image">
+                        <span>📊</span>
+                    </div>
+                    <div class="project-overlay">
+                        <button class="btn btn-primary view-project-btn" data-project="project-2">
+                            <i class="fas fa-eye"></i>
+                            View Details
+                        </button>
+                    </div>
+                    <h3 class="project-title">Social Media Dashboard</h3>
+                    <p class="project-description">
+                        Analytics dashboard for tracking engagement and performance across platforms.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">Vue.js</span>
+                        <span class="project-tag">D3.js</span>
+                        <span class="project-tag">Firebase</span>
+                    </div>
+                    <div class="project-footer">
+                        <div class="project-stats">
+                            <span class="project-stat">
+                                <i class="fas fa-star"></i> 89
+                            </span>
+                            <span class="project-stat">
+                                <i class="fas fa-code-branch"></i> 18
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card card" data-category="mobile">
+                    <div class="project-image">
+                        <span>✅</span>
+                    </div>
+                    <div class="project-overlay">
+                        <button class="btn btn-primary view-project-btn" data-project="project-3">
+                            <i class="fas fa-eye"></i>
+                            View Details
+                        </button>
+                    </div>
+                    <h3 class="project-title">Task Management App</h3>
+                    <p class="project-description">
+                        Kanban-style task manager with team collaboration and deadline tracking.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">React Native</span>
+                        <span class="project-tag">TypeScript</span>
+                        <span class="project-tag">Redux</span>
+                    </div>
+                    <div class="project-footer">
+                        <div class="project-stats">
+                            <span class="project-stat">
+                                <i class="fas fa-star"></i> 156
+                            </span>
+                            <span class="project-stat">
+                                <i class="fas fa-code-branch"></i> 45
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card card" data-category="web">
+                    <div class="project-image">
+                        <span>🌤️</span>
+                    </div>
+                    <div class="project-overlay">
+                        <button class="btn btn-primary view-project-btn" data-project="project-4">
+                            <i class="fas fa-eye"></i>
+                            View Details
+                        </button>
+                    </div>
+                    <h3 class="project-title">Weather Forecast App</h3>
+                    <p class="project-description">
+                        AI-powered weather predictions with beautiful animated backgrounds.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">TensorFlow</span>
+                        <span class="project-tag">React</span>
+                    </div>
+                    <div class="project-footer">
+                        <div class="project-stats">
+                            <span class="project-stat">
+                                <i class="fas fa-star"></i> 78
+                            </span>
+                            <span class="project-stat">
+                                <i class="fas fa-code-branch"></i> 22
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card card" data-category="web">
+                    <div class="project-image">
+                        <span>🎨</span>
+                    </div>
+                    <div class="project-overlay">
+                        <button class="btn btn-primary view-project-btn" data-project="project-5">
+                            <i class="fas fa-eye"></i>
+                            View Details
+                        </button>
+                    </div>
+                    <h3 class="project-title">Portfolio Generator</h3>
+                    <p class="project-description">
+                        Drag-and-drop portfolio builder with multiple themes and export options.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">Next.js</span>
+                        <span class="project-tag">Framer Motion</span>
+                        <span class="project-tag">Tailwind</span>
+                    </div>
+                    <div class="project-footer">
+                        <div class="project-stats">
+                            <span class="project-stat">
+                                <i class="fas fa-star"></i> 203
+                            </span>
+                            <span class="project-stat">
+                                <i class="fas fa-code-branch"></i> 67
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card card" data-category="mobile">
+                    <div class="project-image">
+                        <span>💬</span>
+                    </div>
+                    <div class="project-overlay">
+                        <button class="btn btn-primary view-project-btn" data-project="project-6">
+                            <i class="fas fa-eye"></i>
+                            View Details
+                        </button>
+                    </div>
+                    <h3 class="project-title">Chat Application</h3>
+                    <p class="project-description">
+                        Real-time messaging with encryption, video calls, and file sharing.
+                    </p>
+                    <div class="project-tags">
+                        <span class="project-tag">Socket.io</span>
+                        <span class="project-tag">WebRTC</span>
+                        <span class="project-tag">Express</span>
+                    </div>
+                    <div class="project-footer">
+                        <div class="project-stats">
+                            <span class="project-stat">
+                                <i class="fas fa-star"></i> 145
+                            </span>
+                            <span class="project-stat">
+                                <i class="fas fa-code-branch"></i> 38
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p class="footer-text">© 2024 TechVerse. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                    <a href="#" class="footer-link">Documentation</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modal-title">Project Title</h2>
+                <button class="modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <span id="modal-icon">🛒</span>
+                </div>
+                <p class="modal-description" id="modal-description">
+                    Project description goes here...
+                </p>
+                <div class="modal-tags" id="modal-tags">
+                    <!-- Tags will be dynamically inserted -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="#" class="btn btn-primary">
+                    <i class="fab fa-github"></i>
+                    View Source
+                </a>
+                <a href="#" class="btn btn-secondary">
+                    <i class="fas fa-external-link-alt"></i>
+                    Live Demo
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

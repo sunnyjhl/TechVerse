@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - TechVerse</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Sidebar Toggle Button -->
+    <button class="sidebar-toggle">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TV</div>
+                <span class="logo-text">TechVerse</span>
+            </a>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <div class="nav-section">
+                <div class="nav-section-title">Menu</div>
+                <a href="index.html" class="nav-link">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="projects.html" class="nav-link">
+                    <i class="fas fa-code"></i>
+                    <span>Projects</span>
+                </a>
+                <a href="tools.html" class="nav-link">
+                    <i class="fas fa-tools"></i>
+                    <span>Tools</span>
+                </a>
+                <a href="dashboard.html" class="nav-link active">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+            
+            <div class="nav-section">
+                <div class="nav-section-title">Contact</div>
+                <a href="contact.html" class="nav-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contact</span>
+                </a>
+            </div>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <a href="contact.html" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                <i class="fas fa-rocket"></i>
+                Get Started
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Header (Mobile) -->
+        <header class="top-header">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TV</div>
+                <span class="logo-text">TechVerse</span>
+            </a>
+        </header>
+
+        <!-- Page Header -->
+        <header class="page-header">
+            <h1 class="page-title">Dashboard</h1>
+            <p class="page-subtitle">Monitor your projects and track progress</p>
+        </header>
+
+        <!-- Page Content -->
+        <section class="page-content">
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="stat-value">24</div>
+                    <div class="stat-label">Total Projects</div>
+                    <span class="stat-change positive">
+                        <i class="fas fa-arrow-up"></i>
+                        +3 this month
+                    </span>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-value">12,847</div>
+                    <div class="stat-label">Total Users</div>
+                    <span class="stat-change positive">
+                        <i class="fas fa-arrow-up"></i>
+                        +1,234 this week
+                    </span>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="stat-value">98%</div>
+                    <div class="stat-label">Success Rate</div>
+                    <span class="stat-change positive">
+                        <i class="fas fa-arrow-up"></i>
+                        +2% this month
+                    </span>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon orange">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-value">1,234</div>
+                    <div class="stat-label">Hours Logged</div>
+                    <span class="stat-change negative">
+                        <i class="fas fa-arrow-down"></i>
+                        -12 this week
+                    </span>
+                </div>
+            </div>
+
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+                <!-- Chart Card -->
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3 class="chart-title">Weekly Activity</h3>
+                        <button class="btn btn-small btn-secondary">
+                            <i class="fas fa-download"></i>
+                            Export
+                        </button>
+                    </div>
+                    <div class="chart-container">
+                        <div class="chart-bar" style="height: 60%;" data-label="Mon"></div>
+                        <div class="chart-bar" style="height: 80%;" data-label="Tue"></div>
+                        <div class="chart-bar" style="height: 45%;" data-label="Wed"></div>
+                        <div class="chart-bar" style="height: 90%;" data-label="Thu"></div>
+                        <div class="chart-bar" style="height: 70%;" data-label="Fri"></div>
+                        <div class="chart-bar" style="height: 55%;" data-label="Sat"></div>
+                        <div class="chart-bar" style="height: 30%;" data-label="Sun"></div>
+                    </div>
+                </div>
+
+                <!-- Activity Card -->
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3 class="chart-title">Recent Activity</h3>
+                    </div>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon green">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="activity-content">
+                                <div class="activity-title">Project completed</div>
+                                <div class="activity-time">2 hours ago</div>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon blue">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="activity-content">
+                                <div class="activity-title">Code pushed to GitHub</div>
+                                <div class="activity-time">4 hours ago</div>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon purple">
+                                <i class="fas fa-comment"></i>
+                            </div>
+                            <div class="activity-content">
+                                <div class="activity-title">New comment on issue</div>
+                                <div class="activity-time">6 hours ago</div>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon green">
+                                <i class="fas fa-user-plus"></i>
+                            </div>
+                            <div class="activity-content">
+                                <div class="activity-title">New team member</div>
+                                <div class="activity-time">1 day ago</div>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon blue">
+                                <i class="fas fa-bug"></i>
+                            </div>
+                            <div class="activity-content">
+                                <div class="activity-title">Bug fixed</div>
+                                <div class="activity-time">2 days ago</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Progress -->
+            <div class="grid-2" style="margin-top: 25px;">
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3 class="chart-title">Project Progress</h3>
+                    </div>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-content" style="flex: 2;">
+                                <div class="activity-title">E-Commerce Platform</div>
+                                <div style="display: flex; align-items: center; gap: 10px; margin-top: 8px;">
+                                    <div style="flex: 1; height: 6px; background: var(--bg-tertiary); border-radius: 3px; overflow: hidden;">
+                                        <div style="width: 85%; height: 100%; background: var(--accent-gradient); border-radius: 3px;"></div>
+                                    </div>
+                                    <span style="font-size: 12px; color: var(--text-secondary);">85%</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-content" style="flex: 2;">
+                                <div class="activity-title">Social Dashboard</div>
+                                <div style="display: flex; align-items: center; gap: 10px; margin-top: 8px;">
+                                    <div style="flex: 1; height: 6px; background: var(--bg-tertiary); border-radius: 3px; overflow: hidden;">
+                                        <div style="width: 60%; height: 100%; background: var(--accent-gradient); border-radius: 3px;"></div>
+                                    </div>
+                                    <span style="font-size: 12px; color: var(--text-secondary);">60%</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-content" style="flex: 2;">
+                                <div class="activity-title">Task Management App</div>
+                                <div style="display: flex; align-items: center; gap: 10px; margin-top: 8px;">
+                                    <div style="flex: 1; height: 6px; background: var(--bg-tertiary); border-radius: 3px; overflow: hidden;">
+                                        <div style="width: 92%; height: 100%; background: var(--accent-gradient); border-radius: 3px;"></div>
+                                    </div>
+                                    <span style="font-size: 12px; color: var(--text-secondary);">92%</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-content" style="flex: 2;">
+                                <div class="activity-title">Weather App</div>
+                                <div style="display: flex; align-items: center; gap: 10px; margin-top: 8px;">
+                                    <div style="flex: 1; height: 6px; background: var(--bg-tertiary); border-radius: 3px; overflow: hidden;">
+                                        <div style="width: 45%; height: 100%; background: var(--accent-gradient); border-radius: 3px;"></div>
+                                    </div>
+                                    <span style="font-size: 12px; color: var(--text-secondary);">45%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3 class="chart-title">Quick Stats</h3>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                        <div class="stat-card" style="padding: 20px; text-align: center;">
+                            <div class="stat-icon blue" style="width: 45px; height: 45px; font-size: 18px; margin: 0 auto 15px;">
+                                <i class="fas fa-code-branch"></i>
+                            </div>
+                            <div class="stat-value" style="font-size: 24px;">156</div>
+                            <div class="stat-label">Repositories</div>
+                        </div>
+                        
+                        <div class="stat-card" style="padding: 20px; text-align: center;">
+                            <div class="stat-icon purple" style="width: 45px; height: 45px; font-size: 18px; margin: 0 auto 15px;">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="stat-value" style="font-size: 24px;">2.4K</div>
+                            <div class="stat-label">Total Stars</div>
+                        </div>
+                        
+                        <div class="stat-card" style="padding: 20px; text-align: center;">
+                            <div class="stat-icon green" style="width: 45px; height: 45px; font-size: 18px; margin: 0 auto 15px;">
+                                <i class="fas fa-code-commit"></i>
+                            </div>
+                            <div class="stat-value" style="font-size: 24px;">1,892</div>
+                            <div class="stat-label">Commits</div>
+                        </div>
+                        
+                        <div class="stat-card" style="padding: 20px; text-align: center;">
+                            <div class="stat-icon orange" style="width: 45px; height: 45px; font-size: 18px; margin: 0 auto 15px;">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="stat-value" style="font-size: 24px;">48</div>
+                            <div class="stat-label">Achievements</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p class="footer-text">© 2024 TechVerse. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                    <a href="#" class="footer-link">Documentation</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
